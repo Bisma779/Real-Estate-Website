@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial sans-serif;
+    background:#ccc;
+}
+/* Navbar*/
+.navbar{
+    background: #0f9d58;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+}
+/*Hero*/
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url(buildings.png);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.hero p{
+    margin-bottom: 20px;
+    color: rgb(4, 0, 0);
+}
+.search-box{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.search-box input,
+.search-box select{
+    padding: 12px;
+    width: 220px;
+    border: 1px solid #ccc;
+}
+.search-box button:hover{
+    padding: 12px 25px;
+    border: none;
+    background:darkgreen;
+    color: white;
+    cursor: pointer;
+}
+/*Property heading*/
+.property-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+.property-heading h2{
+    font-size: 32px;
+}
+.property-heading a{
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+}
+/* Property Cards*/
+.properties{
+    padding: 40px ;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 20px;
+    justify-content: center;
+    
+}
+.card{
+    background: #f9f9f9;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0 0.1);
+    transition: 0.3s;
+}
+.card-hover{
+    transform: translateY(-10px);
+}
+.card img{
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    height: 200px;
+}
+.tag{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    background: green;
+    color: white;
+
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.hot{
+    background: red;
+}
+.card-content{
+    padding: 15px;
+}
+.card-content h2{
+    margin-bottom: 8px;
+}
+.card-content p{
+    color: gray;
+    margin-bottom: 10px ;
+}
+.details{
+    display: flex;
+    justify-content: space-between;
+    
+    margin: 15px 0;
+}
+/* Agent Box*/
+.agent-section{
+    padding: 40px;
+}
+.agent-box{
+    background: white;
+    max-width: 400px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.agent-box h2{
+    margin-bottom: 20px;
+}
+.agent-box input,
+.agent-box textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+.agent-box button:hover{
+    width: 100%;
+    padding: 12px;
+     border: none;
+     background: darkgreen;
+     color: white;
+     cursor: pointer;
+}
+/* Table*/
+.table-section{
+    padding: 40px;
+}
+.table-section h2{
+    margin-bottom: 20px;
+}
+table{
+    width: 100%;
+    background: white;
+     border-collapse: collapse;
+}
+th,td{
+    border: 1px solid #ddd;
+    padding: 15px;
+}
+th{
+    background: #0f9d58;
+    color:  white;
+}
+tr:nth-child(even){
+    background: #f9f9f9;
+}
+/*Responsive*/
+@media( max-width:769px){
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero h1{
+        font-size: 28px;
+    }
+}
